@@ -18,7 +18,9 @@ Step 2 - Create a data set
 Once you select your project name, click View Actions icon > Create data set. Then you name your data set as accordingly. 
 
 <a href="url"><img src="https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/create_dataset_01.png" align="center" height="400"></a>
+
 <a href="url"><img src="https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/create_dataset_02.png" align="center" height="400"></a>
+
 <a href="url"><img src="https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/create_dataset_03.png" align="center" height="400"></a>
 
 Take note: Please take note of your project location because later on you will need to put it into your dbt `profiles.yml` config file. For example, I chose Singapore (asia-southeast1) as my data location.
