@@ -9,6 +9,9 @@ Step 1 - Create a BigQuery project
 
 ![](https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/BigQuery_project_01.png)
 
+<a href="url"><img src="https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/BigQuery_project_01.png" align="left" height="48" width="48" ></a>
+
+
 Once you signed in your BigQuery account, please follow these steps to create a BigQuery project:
 1. Go to the [BigQuery Console](https://console.cloud.google.com/bigquery)
 2. Create a new project
