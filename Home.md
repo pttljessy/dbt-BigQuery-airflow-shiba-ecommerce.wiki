@@ -9,7 +9,7 @@ Step 1 - Create a BigQuery project
 
 ![](https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/BigQuery_project_01.png)
 
-<a href="url"><img src="https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/BigQuery_project_01.png" align="left" height="48" width="48" ></a>
+<a href="url"><img src="https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/BigQuery_project_01.png" align="center" height="500"></a>
 
 
 Once you signed in your BigQuery account, please follow these steps to create a BigQuery project:
