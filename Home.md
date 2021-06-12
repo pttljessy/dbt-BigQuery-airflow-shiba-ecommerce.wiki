@@ -7,17 +7,19 @@ For data pre-processing process, I break down into 4 steps as follows:
 Step 1 - Create a BigQuery project
 [Google Cloud BigQuery](https://cloud.google.com/bigquery) is one of Google Cloud Platform (GCP) services. If you have a Gmail account, you can create a BigQuery account by signing in with your google account.
 
-<a href="url"><img src="https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/BigQuery_project_01.png" align="center" height="400"></a>
-<a href="url"><img src="https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/BigQuery_project_02.png" align="center" height="200"></a>
-
-
 Once you signed in your BigQuery account, please follow these steps to create a BigQuery project:
 1. Go to the [BigQuery Console](https://console.cloud.google.com/bigquery)
 2. Create a new project
 3. Head back to the the BigQuery Console, and ensure your new project is selected. 
 
+<a href="url"><img src="https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/BigQuery_project_01.png" align="center" height="400"></a>
+
 Step 2 - Create a data set 
 Once you select your project name, click View Actions icon > Create data set. Then you name your data set as accordingly. 
+
+<a href="url"><img src="https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/create_dataset_01.png" align="center" height="400"></a>
+<a href="url"><img src="https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/create_dataset_02.png" align="center" height="400"></a>
+<a href="url"><img src="https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/create_dataset_03.png" align="center" height="400"></a>
 
 Take note: Please take note of your project location because later on you will need to put it into your dbt `profiles.yml` config file. For example, I chose Singapore (asia-southeast1) as my data location.
 
