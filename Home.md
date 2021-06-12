@@ -20,6 +20,7 @@ Once you select your project name, click View Actions icon > Create data set. Th
 <a href="url"><img src="https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/create_dataset_01.png" align="center" height="400"></a>
 
 <a href="url"><img src="https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/create_dataset_02.png" align="center" height="400"></a>
+
 Take note: Please take note of your project location because later on you will need to put it into your dbt `profiles.yml` config file. For example, I chose Singapore (asia-southeast1) as my data location.
 
 Step 3 - Clean data & Import data
@@ -31,9 +32,11 @@ We will take an example of uploading the `olist_customers_dataset.csv` first.
 In your newly created dataset, click Create Table > Upload from csv files > Name your table > Auto schema detect. See the image below (success).
 
 <a href="url"><img src="https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/table_customers_create.png" align="center" height="400"></a>
+
 Create `customers` table.
 
-<a href="url"><img src="https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/table_customers_preview.png" align="center" height="400"></a>
+<a href="url"><img src="https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/table_customers_preview.png" align="center"></a>
+
 `Customers` table in preview
 
 Another example is with `olist_order_items_dataset.csv`. 
