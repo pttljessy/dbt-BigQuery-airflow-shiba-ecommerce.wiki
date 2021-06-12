@@ -7,9 +7,8 @@ For data pre-processing process, I break down into 4 steps as follows:
 Step 1 - Create a BigQuery project
 [Google Cloud BigQuery](https://cloud.google.com/bigquery) is one of Google Cloud Platform (GCP) services. If you have a Gmail account, you can create a BigQuery account by signing in with your google account.
 
-![](https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/BigQuery_project_01.png)
-
-<a href="url"><img src="https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/BigQuery_project_01.png" align="center" height="500"></a>
+<a href="url"><img src="https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/BigQuery_project_01.png" align="center" height="400"></a>
+<a href="url"><img src="https://github.com/pttljessy/dbt-BigQuery-airflow-shiba-ecommerce/blob/main/images/BigQuery_project_02.png" align="center" height="200"></a>
 
 
 Once you signed in your BigQuery account, please follow these steps to create a BigQuery project:
